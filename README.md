@@ -1,10 +1,11 @@
-### Reading construction drawings with machine learning
+### Aimad Lakbabti: reading construction drawings with machine learning
 
 I am a data and ML engineer. I build models that read construction drawings: where the walls are, how many doors,
 which symbol is which, and where the legend, schedules and title block sit on a sheet. Before this I built a
 document-AI pipeline that turned building documents into asset registers and maintenance forecasts.
 
 Open to contract and full-time work in construction tech, proptech and engineering firms. Remote preferred; relocation possible.
+Contact: [aimadlak7@gmail.com](mailto:aimadlak7@gmail.com)
 
 | Repository | What it is | Headline |
 |---|---|---|
